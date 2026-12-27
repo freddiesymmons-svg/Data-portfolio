@@ -1,0 +1,252 @@
+design,year,turbine,treated,uplift,n_pre,n_post
+RES calendar (14 Mar-31 Aug),2017,T01,False,0.368,10673,11641
+RES calendar (14 Mar-31 Aug),2017,T02,True,0.318,11713,12410
+RES calendar (14 Mar-31 Aug),2017,T03,True,0.275,12360,12680
+RES calendar (14 Mar-31 Aug),2017,T04,False,0.442,10722,11657
+RES calendar (14 Mar-31 Aug),2017,T05,False,0.339,10594,11635
+RES calendar (14 Mar-31 Aug),2017,T06,True,-1.002,8641,10155
+RES calendar (14 Mar-31 Aug),2017,T07,False,-0.582,12217,12760
+RES calendar (14 Mar-31 Aug),2017,T08,True,-0.199,10885,12215
+RES calendar (14 Mar-31 Aug),2017,T09,True,-0.127,12377,13411
+RES calendar (14 Mar-31 Aug),2017,T10,False,-1.319,8754,10667
+RES calendar (14 Mar-31 Aug),2017,T11,False,0.634,10990,11479
+RES calendar (14 Mar-31 Aug),2017,T12,False,0.852,11007,11483
+RES calendar (14 Mar-31 Aug),2017,T13,True,0.704,10994,11698
+RES calendar (14 Mar-31 Aug),2017,T14,False,0.059,10999,11469
+RES calendar (14 Mar-31 Aug),2017,T15,False,-1.662,8366,9642
+RES calendar (14 Mar-31 Aug),2017,T16,True,1.349,6215,3351
+RES calendar (14 Mar-31 Aug),2017,T17,False,-2.631,6324,6848
+RES calendar (14 Mar-31 Aug),2017,T18,False,-0.051,7686,8989
+RES calendar (14 Mar-31 Aug),2017,T19,False,1.869,8059,8056
+RES calendar (14 Mar-31 Aug),2017,T20,True,0.757,8818,9318
+RES calendar (14 Mar-31 Aug),2017,T21,True,-0.912,9025,9531
+RES calendar (14 Mar-31 Aug),2018,T01,False,1.533,11641,8057
+RES calendar (14 Mar-31 Aug),2018,T02,True,-1.539,12410,8542
+RES calendar (14 Mar-31 Aug),2018,T03,True,0.234,12680,8951
+RES calendar (14 Mar-31 Aug),2018,T04,False,-0.157,11657,8057
+RES calendar (14 Mar-31 Aug),2018,T05,False,-0.639,11635,8057
+RES calendar (14 Mar-31 Aug),2018,T06,True,-0.725,10155,7955
+RES calendar (14 Mar-31 Aug),2018,T07,False,-0.057,12760,9121
+RES calendar (14 Mar-31 Aug),2018,T08,True,0.602,12215,7858
+RES calendar (14 Mar-31 Aug),2018,T09,True,0.85,13411,10018
+RES calendar (14 Mar-31 Aug),2018,T10,False,0.433,10667,8193
+RES calendar (14 Mar-31 Aug),2018,T11,False,0.03,11479,9183
+RES calendar (14 Mar-31 Aug),2018,T12,False,-0.236,11483,9183
+RES calendar (14 Mar-31 Aug),2018,T13,True,-1.92,11698,9652
+RES calendar (14 Mar-31 Aug),2018,T14,False,-0.597,11469,9183
+RES calendar (14 Mar-31 Aug),2018,T15,False,-0.318,9642,7370
+RES calendar (14 Mar-31 Aug),2018,T16,True,,3351,1249
+RES calendar (14 Mar-31 Aug),2018,T17,False,3.235,6848,4222
+RES calendar (14 Mar-31 Aug),2018,T18,False,-0.488,8989,6953
+RES calendar (14 Mar-31 Aug),2018,T19,False,-0.929,8056,6156
+RES calendar (14 Mar-31 Aug),2018,T20,True,0.688,9318,7209
+RES calendar (14 Mar-31 Aug),2018,T21,True,1.527,9531,7226
+RES calendar (14 Mar-31 Aug),2019,T01,False,-2.081,8057,10940
+RES calendar (14 Mar-31 Aug),2019,T02,True,-0.018,8542,11540
+RES calendar (14 Mar-31 Aug),2019,T03,True,0.86,8951,11716
+RES calendar (14 Mar-31 Aug),2019,T04,False,-0.459,8057,10940
+RES calendar (14 Mar-31 Aug),2019,T05,False,2.715,8057,10940
+RES calendar (14 Mar-31 Aug),2019,T06,True,1.089,7955,9615
+RES calendar (14 Mar-31 Aug),2019,T07,False,1.531,9121,11698
+RES calendar (14 Mar-31 Aug),2019,T08,True,-0.8,7858,11002
+RES calendar (14 Mar-31 Aug),2019,T09,True,-0.455,10018,12831
+RES calendar (14 Mar-31 Aug),2019,T10,False,-1.001,8193,10490
+RES calendar (14 Mar-31 Aug),2019,T11,False,-0.116,9183,12287
+RES calendar (14 Mar-31 Aug),2019,T12,False,1.277,9183,12287
+RES calendar (14 Mar-31 Aug),2019,T13,True,2.413,9652,12573
+RES calendar (14 Mar-31 Aug),2019,T14,False,-0.952,9183,12287
+RES calendar (14 Mar-31 Aug),2019,T15,False,1.061,7370,9490
+RES calendar (14 Mar-31 Aug),2019,T16,True,,1249,2519
+RES calendar (14 Mar-31 Aug),2019,T17,False,0.153,4222,6120
+RES calendar (14 Mar-31 Aug),2019,T18,False,-1.259,6953,9288
+RES calendar (14 Mar-31 Aug),2019,T19,False,0.329,6156,7425
+RES calendar (14 Mar-31 Aug),2019,T20,True,1.52,7209,9453
+RES calendar (14 Mar-31 Aug),2019,T21,True,2.918,7226,9332
+RES calendar (14 Mar-31 Aug),2020,T01,False,-0.693,10940,10477
+RES calendar (14 Mar-31 Aug),2020,T02,True,-0.659,11540,11193
+RES calendar (14 Mar-31 Aug),2020,T03,True,0.24,11716,11401
+RES calendar (14 Mar-31 Aug),2020,T04,False,0.326,10940,10477
+RES calendar (14 Mar-31 Aug),2020,T05,False,-0.534,10940,10477
+RES calendar (14 Mar-31 Aug),2020,T06,True,-0.787,9615,9583
+RES calendar (14 Mar-31 Aug),2020,T07,False,1.111,11698,11691
+RES calendar (14 Mar-31 Aug),2020,T08,True,-0.319,11002,10489
+RES calendar (14 Mar-31 Aug),2020,T09,True,0.622,12831,12787
+RES calendar (14 Mar-31 Aug),2020,T10,False,0.826,10490,9956
+RES calendar (14 Mar-31 Aug),2020,T11,False,-0.078,12287,11062
+RES calendar (14 Mar-31 Aug),2020,T12,False,-0.341,12287,11062
+RES calendar (14 Mar-31 Aug),2020,T13,True,-0.571,12573,11090
+RES calendar (14 Mar-31 Aug),2020,T14,False,0.195,12287,11062
+RES calendar (14 Mar-31 Aug),2020,T15,False,-0.37,9490,4500
+RES calendar (14 Mar-31 Aug),2020,T16,True,,2519,1016
+RES calendar (14 Mar-31 Aug),2020,T17,False,2.756,6120,3025
+RES calendar (14 Mar-31 Aug),2020,T18,False,-0.589,9288,4079
+RES calendar (14 Mar-31 Aug),2020,T19,False,0.307,7425,3666
+RES calendar (14 Mar-31 Aug),2020,T20,True,-1.737,9453,4279
+RES calendar (14 Mar-31 Aug),2020,T21,True,-0.643,9332,4295
+RES calendar (14 Mar-31 Aug),2021,T01,False,-0.516,10477,8718
+RES calendar (14 Mar-31 Aug),2021,T02,True,0.589,11193,9677
+RES calendar (14 Mar-31 Aug),2021,T03,True,-0.174,11401,9200
+RES calendar (14 Mar-31 Aug),2021,T04,False,-0.402,10477,8718
+RES calendar (14 Mar-31 Aug),2021,T05,False,0.911,10477,8718
+RES calendar (14 Mar-31 Aug),2021,T06,True,-0.026,9583,7410
+RES calendar (14 Mar-31 Aug),2021,T07,False,-0.254,11691,9795
+RES calendar (14 Mar-31 Aug),2021,T08,True,0.339,10489,8905
+RES calendar (14 Mar-31 Aug),2021,T09,True,0.07,12787,10965
+RES calendar (14 Mar-31 Aug),2021,T10,False,-0.783,9956,8235
+RES calendar (14 Mar-31 Aug),2021,T11,False,-2.015,11062,9299
+RES calendar (14 Mar-31 Aug),2021,T12,False,-0.071,11062,9299
+RES calendar (14 Mar-31 Aug),2021,T13,True,1.678,11090,9433
+RES calendar (14 Mar-31 Aug),2021,T14,False,2.054,11062,9299
+RES calendar (14 Mar-31 Aug),2021,T15,False,1.841,4500,7708
+RES calendar (14 Mar-31 Aug),2021,T16,True,,1016,2490
+RES calendar (14 Mar-31 Aug),2021,T17,False,-0.174,3025,4916
+RES calendar (14 Mar-31 Aug),2021,T18,False,5.808,4079,6776
+RES calendar (14 Mar-31 Aug),2021,T19,False,1.952,3666,6570
+RES calendar (14 Mar-31 Aug),2021,T20,True,1.617,4279,4367
+RES calendar (14 Mar-31 Aug),2021,T21,True,6.05,4295,7285
+RES calendar (14 Mar-31 Aug),2024,T01,False,0.639,5154,11351
+RES calendar (14 Mar-31 Aug),2024,T02,True,2.075,5762,12014
+RES calendar (14 Mar-31 Aug),2024,T03,True,2.729,6063,12548
+RES calendar (14 Mar-31 Aug),2024,T04,False,-1.167,5154,11211
+RES calendar (14 Mar-31 Aug),2024,T05,False,2.373,5151,11342
+RES calendar (14 Mar-31 Aug),2024,T06,True,2.659,4458,10134
+RES calendar (14 Mar-31 Aug),2024,T07,False,2.266,5806,12408
+RES calendar (14 Mar-31 Aug),2024,T08,True,-0.871,5244,11518
+RES calendar (14 Mar-31 Aug),2024,T09,True,0.577,5860,13064
+RES calendar (14 Mar-31 Aug),2024,T10,False,3.872,4134,10168
+RES calendar (14 Mar-31 Aug),2024,T11,False,1.925,4266,11422
+RES calendar (14 Mar-31 Aug),2024,T12,False,-1.432,4689,11736
+RES calendar (14 Mar-31 Aug),2024,T13,True,2.681,4980,11914
+RES calendar (14 Mar-31 Aug),2024,T14,False,0.157,4689,11735
+RES calendar (14 Mar-31 Aug),2024,T15,False,7.752,4275,9537
+RES calendar (14 Mar-31 Aug),2024,T16,True,3.418,2021,4290
+RES calendar (14 Mar-31 Aug),2024,T17,False,0.308,2635,5307
+RES calendar (14 Mar-31 Aug),2024,T18,False,8.113,3746,8357
+RES calendar (14 Mar-31 Aug),2024,T19,False,2.41,3087,7564
+RES calendar (14 Mar-31 Aug),2024,T20,True,4.71,4012,8623
+summer-matched (1 Jun-31 Aug),2017,T01,False,1.999,5961,6269
+summer-matched (1 Jun-31 Aug),2017,T02,True,0.754,6630,6765
+summer-matched (1 Jun-31 Aug),2017,T03,True,0.782,6994,7155
+summer-matched (1 Jun-31 Aug),2017,T04,False,-0.126,5997,6269
+summer-matched (1 Jun-31 Aug),2017,T05,False,-0.027,5922,6269
+summer-matched (1 Jun-31 Aug),2017,T06,True,0.106,4740,5903
+summer-matched (1 Jun-31 Aug),2017,T07,False,-0.724,6935,6986
+summer-matched (1 Jun-31 Aug),2017,T08,True,-0.164,6077,6867
+summer-matched (1 Jun-31 Aug),2017,T09,True,0.859,7010,7719
+summer-matched (1 Jun-31 Aug),2017,T10,False,-0.693,4728,6188
+summer-matched (1 Jun-31 Aug),2017,T11,False,0.603,6088,6546
+summer-matched (1 Jun-31 Aug),2017,T12,False,0.736,6091,6546
+summer-matched (1 Jun-31 Aug),2017,T13,True,0.737,6045,6729
+summer-matched (1 Jun-31 Aug),2017,T14,False,0.576,6085,6546
+summer-matched (1 Jun-31 Aug),2017,T15,False,-3.978,4686,5122
+summer-matched (1 Jun-31 Aug),2017,T16,True,,3607,878
+summer-matched (1 Jun-31 Aug),2017,T17,False,-4.259,3849,3384
+summer-matched (1 Jun-31 Aug),2017,T18,False,-1.769,4362,4748
+summer-matched (1 Jun-31 Aug),2017,T19,False,1.341,4501,4222
+summer-matched (1 Jun-31 Aug),2017,T20,True,1.277,5040,5080
+summer-matched (1 Jun-31 Aug),2017,T21,True,-0.09,5137,5118
+summer-matched (1 Jun-31 Aug),2018,T01,False,1.518,6269,4553
+summer-matched (1 Jun-31 Aug),2018,T02,True,-2.318,6765,4689
+summer-matched (1 Jun-31 Aug),2018,T03,True,1.114,7155,5012
+summer-matched (1 Jun-31 Aug),2018,T04,False,-0.263,6269,4553
+summer-matched (1 Jun-31 Aug),2018,T05,False,-0.61,6269,4553
+summer-matched (1 Jun-31 Aug),2018,T06,True,-1.026,5903,4637
+summer-matched (1 Jun-31 Aug),2018,T07,False,1.28,6986,5157
+summer-matched (1 Jun-31 Aug),2018,T08,True,-0.372,6867,4234
+summer-matched (1 Jun-31 Aug),2018,T09,True,1.146,7719,5504
+summer-matched (1 Jun-31 Aug),2018,T10,False,-0.477,6188,4751
+summer-matched (1 Jun-31 Aug),2018,T11,False,-0.404,6546,4972
+summer-matched (1 Jun-31 Aug),2018,T12,False,0.375,6546,4972
+summer-matched (1 Jun-31 Aug),2018,T13,True,-2.14,6729,5267
+summer-matched (1 Jun-31 Aug),2018,T14,False,-0.255,6546,4972
+summer-matched (1 Jun-31 Aug),2018,T15,False,-0.96,5122,4260
+summer-matched (1 Jun-31 Aug),2018,T16,True,,878,484
+summer-matched (1 Jun-31 Aug),2018,T17,False,9.573,3384,2370
+summer-matched (1 Jun-31 Aug),2018,T18,False,-1.229,4748,3715
+summer-matched (1 Jun-31 Aug),2018,T19,False,-1.48,4222,3373
+summer-matched (1 Jun-31 Aug),2018,T20,True,-0.353,5080,3835
+summer-matched (1 Jun-31 Aug),2018,T21,True,0.528,5118,3873
+summer-matched (1 Jun-31 Aug),2019,T01,False,-2.681,4553,5845
+summer-matched (1 Jun-31 Aug),2019,T02,True,1.255,4689,6248
+summer-matched (1 Jun-31 Aug),2019,T03,True,2.11,5012,6521
+summer-matched (1 Jun-31 Aug),2019,T04,False,-0.293,4553,5845
+summer-matched (1 Jun-31 Aug),2019,T05,False,3.384,4553,5845
+summer-matched (1 Jun-31 Aug),2019,T06,True,1.99,4637,5041
+summer-matched (1 Jun-31 Aug),2019,T07,False,0.555,5157,6344
+summer-matched (1 Jun-31 Aug),2019,T08,True,-1.092,4234,5851
+summer-matched (1 Jun-31 Aug),2019,T09,True,-1.112,5504,6642
+summer-matched (1 Jun-31 Aug),2019,T10,False,-1.489,4751,5472
+summer-matched (1 Jun-31 Aug),2019,T11,False,0.585,4972,6457
+summer-matched (1 Jun-31 Aug),2019,T12,False,-0.486,4972,6457
+summer-matched (1 Jun-31 Aug),2019,T13,True,1.836,5267,6726
+summer-matched (1 Jun-31 Aug),2019,T14,False,0.122,4972,6457
+summer-matched (1 Jun-31 Aug),2019,T15,False,5.063,4260,4891
+summer-matched (1 Jun-31 Aug),2019,T16,True,,484,863
+summer-matched (1 Jun-31 Aug),2019,T17,False,0.186,2370,2869
+summer-matched (1 Jun-31 Aug),2019,T18,False,-3.332,3715,4809
+summer-matched (1 Jun-31 Aug),2019,T19,False,1.994,3373,3951
+summer-matched (1 Jun-31 Aug),2019,T20,True,2.329,3835,4858
+summer-matched (1 Jun-31 Aug),2019,T21,True,4.607,3873,4674
+summer-matched (1 Jun-31 Aug),2020,T01,False,-0.803,5845,6118
+summer-matched (1 Jun-31 Aug),2020,T02,True,-1.304,6248,6624
+summer-matched (1 Jun-31 Aug),2020,T03,True,0.157,6521,6524
+summer-matched (1 Jun-31 Aug),2020,T04,False,1.08,5845,6118
+summer-matched (1 Jun-31 Aug),2020,T05,False,-1.235,5845,6118
+summer-matched (1 Jun-31 Aug),2020,T06,True,1.35,5041,5193
+summer-matched (1 Jun-31 Aug),2020,T07,False,1.464,6344,6812
+summer-matched (1 Jun-31 Aug),2020,T08,True,0.381,5851,5904
+summer-matched (1 Jun-31 Aug),2020,T09,True,1.177,6642,7018
+summer-matched (1 Jun-31 Aug),2020,T10,False,2.307,5472,5354
+summer-matched (1 Jun-31 Aug),2020,T11,False,0.416,6457,6125
+summer-matched (1 Jun-31 Aug),2020,T12,False,-0.523,6457,6125
+summer-matched (1 Jun-31 Aug),2020,T13,True,0.605,6726,5786
+summer-matched (1 Jun-31 Aug),2020,T14,False,0.011,6457,6125
+summer-matched (1 Jun-31 Aug),2020,T15,False,-2.779,4891,4500
+summer-matched (1 Jun-31 Aug),2020,T16,True,,863,1016
+summer-matched (1 Jun-31 Aug),2020,T17,False,2.571,2869,3025
+summer-matched (1 Jun-31 Aug),2020,T18,False,-0.405,4809,4079
+summer-matched (1 Jun-31 Aug),2020,T19,False,0.111,3951,3666
+summer-matched (1 Jun-31 Aug),2020,T20,True,-0.965,4858,4279
+summer-matched (1 Jun-31 Aug),2020,T21,True,-0.648,4674,4295
+summer-matched (1 Jun-31 Aug),2021,T01,False,0.334,6118,4261
+summer-matched (1 Jun-31 Aug),2021,T02,True,2.032,6624,4869
+summer-matched (1 Jun-31 Aug),2021,T03,True,1.289,6524,4994
+summer-matched (1 Jun-31 Aug),2021,T04,False,-1.655,6118,4261
+summer-matched (1 Jun-31 Aug),2021,T05,False,1.762,6118,4261
+summer-matched (1 Jun-31 Aug),2021,T06,True,0.02,5193,3525
+summer-matched (1 Jun-31 Aug),2021,T07,False,-0.448,6812,4973
+summer-matched (1 Jun-31 Aug),2021,T08,True,0.344,5904,4300
+summer-matched (1 Jun-31 Aug),2021,T09,True,0.12,7018,5687
+summer-matched (1 Jun-31 Aug),2021,T10,False,2.719,5354,3823
+summer-matched (1 Jun-31 Aug),2021,T11,False,-1.498,6125,4689
+summer-matched (1 Jun-31 Aug),2021,T12,False,-1.065,6125,4689
+summer-matched (1 Jun-31 Aug),2021,T13,True,1.907,5786,4757
+summer-matched (1 Jun-31 Aug),2021,T14,False,2.833,6125,4689
+summer-matched (1 Jun-31 Aug),2021,T15,False,1.822,4500,3496
+summer-matched (1 Jun-31 Aug),2021,T16,True,,1016,1057
+summer-matched (1 Jun-31 Aug),2021,T17,False,1.646,3025,2534
+summer-matched (1 Jun-31 Aug),2021,T18,False,1.642,4079,3277
+summer-matched (1 Jun-31 Aug),2021,T19,False,1.306,3666,3135
+summer-matched (1 Jun-31 Aug),2021,T20,True,2.037,4279,3639
+summer-matched (1 Jun-31 Aug),2021,T21,True,1.689,4295,3620
+summer-matched (1 Jun-31 Aug),2024,T01,False,-0.441,5009,6274
+summer-matched (1 Jun-31 Aug),2024,T02,True,-0.288,5588,6903
+summer-matched (1 Jun-31 Aug),2024,T03,True,1.939,5879,7210
+summer-matched (1 Jun-31 Aug),2024,T04,False,-1.744,5009,6135
+summer-matched (1 Jun-31 Aug),2024,T05,False,3.013,5006,6272
+summer-matched (1 Jun-31 Aug),2024,T06,True,1.757,4393,5434
+summer-matched (1 Jun-31 Aug),2024,T07,False,1.697,5627,7063
+summer-matched (1 Jun-31 Aug),2024,T08,True,-0.203,5099,6294
+summer-matched (1 Jun-31 Aug),2024,T09,True,0.337,5691,7510
+summer-matched (1 Jun-31 Aug),2024,T10,False,4.332,4067,5565
+summer-matched (1 Jun-31 Aug),2024,T11,False,1.841,4117,6841
+summer-matched (1 Jun-31 Aug),2024,T12,False,-1.152,4540,6980
+summer-matched (1 Jun-31 Aug),2024,T13,True,2.915,4430,7054
+summer-matched (1 Jun-31 Aug),2024,T14,False,-0.685,4540,6975
+summer-matched (1 Jun-31 Aug),2024,T15,False,5.234,4211,5164
+summer-matched (1 Jun-31 Aug),2024,T16,True,3.857,1958,2493
+summer-matched (1 Jun-31 Aug),2024,T17,False,-1.644,2575,3006
+summer-matched (1 Jun-31 Aug),2024,T18,False,8.137,3682,4387
+summer-matched (1 Jun-31 Aug),2024,T19,False,-0.079,3023,4190
+summer-matched (1 Jun-31 Aug),2024,T20,True,1.637,3942,4752
+summer-matched (1 Jun-31 Aug),2024,T21,True,4.506,3928,4845

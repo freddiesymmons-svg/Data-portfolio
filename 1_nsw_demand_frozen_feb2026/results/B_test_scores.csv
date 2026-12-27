@@ -1,0 +1,20 @@
+model,n,MAE,RMSE,MAPE,bias,MAE_top10pct_days,MAE_hot_days(>=32C)
+"BLEND LightGBM NAIVE ECMWF + AEMO (w=0.30, set on validation)",730,185.2,255.1,1.9,-35.4,294.8,427.8
+"BLEND LightGBM STRICT timing + AEMO (w=0.30, set on validation)",730,188.7,262.2,1.9,-35.2,310.5,437.3
+Ensemble + AEMO (equal weights),730,192.6,267.5,2.0,-39.7,334.3,455.6
+LightGBM | ORACLE actual weather,730,192.8,276.9,2.0,-0.1,356.7,509.0
+AEMO pre-dispatch (13:00 D-1),730,203.6,275.2,2.1,-41.3,292.2,413.4
+"LightGBM | NAIVE train-actual, ECMWF forecast",730,208.3,300.7,2.1,-21.7,365.1,567.5
+"LightGBM | AUGMENTED, ECMWF forecast",730,218.6,317.7,2.2,-42.4,428.0,580.7
+"LightGBM | NAIVE, ECMWF STRICT timing (48h-old run)",730,220.3,327.1,2.2,-20.9,424.3,647.4
+"Ensemble (Linear+LightGBM, AUGMENTED, ECMWF)",730,231.7,324.5,2.4,-38.1,408.8,550.1
+"LightGBM | NAIVE train-actual, GFS forecast",730,245.6,340.4,2.5,54.1,373.4,497.7
+Linear | ORACLE actual weather,730,252.8,338.9,2.6,38.0,331.1,484.4
+"Linear | NAIVE train-actual, ECMWF forecast",730,258.0,347.8,2.7,12.8,364.1,553.1
+"LightGBM | FC-TRAINED (GFS, 2021+), ECMWF forecast",730,258.8,366.8,2.6,-35.6,492.5,668.9
+"Linear | FC-TRAINED (GFS, 2021+), ECMWF forecast",730,264.4,361.2,2.7,-48.3,437.9,619.1
+"Linear | NAIVE train-actual, GFS forecast",730,269.0,371.4,2.8,39.6,360.7,487.1
+"Linear | NAIVE, ECMWF STRICT timing (48h-old run)",730,272.8,375.7,2.8,10.2,430.9,642.2
+"Linear | AUGMENTED, ECMWF forecast",730,278.0,373.1,2.9,-33.9,426.1,610.9
+Persistence (2 days ago),730,817.1,1149.6,8.5,9.7,1259.1,1829.3
+Seasonal naive (same day last week),730,875.5,1301.0,9.1,2.1,1510.4,2490.4

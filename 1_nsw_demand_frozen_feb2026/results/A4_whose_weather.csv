@@ -1,0 +1,17 @@
+index,oos_r2,oos_mae_mw
+learned non-negative site weights (NNLS),0.47,538.716
+POPULATION-WEIGHTED (used in models),0.446,545.8
+all 12 sites as separate regressors (48 terms),0.446,539.513
+equal weights,0.444,547.331
+parramatta,0.424,555.117
+liverpool,0.394,567.724
+gosford,0.386,567.963
+penrith,0.372,569.726
+wollongong,0.332,591.134
+sydney_east,0.321,591.833
+newcastle,0.253,612.799
+canberra,0.206,610.152
+dubbo,0.202,619.308
+tamworth,0.118,646.411
+wagga,0.102,634.582
+albury,0.051,646.726
